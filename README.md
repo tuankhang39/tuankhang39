@@ -1,75 +1,125 @@
 <div align="center">
 
-# Tuan Khang
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1200&color=111111&center=true&vCenter=true&width=600&lines=%24+whoami;L%C3%AA+Tu%E1%BA%A5n+Khang;Fullstack+Developer+%C2%B7+4%2B+yrs;Not+a+TikToker." alt="typing" />
 
-**Software Developer · Building products from idea to implementation**
+**Builds enterprise systems by day · ships side products by night · sleep is still in the backlog**
 
-I build thoughtful digital experiences across web, backend, and mobile. My current focus is on practical learning tools and a game inspired by everyday life in southern Vietnam.
-
-[GitHub](https://github.com/tuankhang39) · [Study Chinese](https://tinhtiemxan.com)
+[![Portfolio](https://img.shields.io/badge/portfolio-tuankhang39.github.io-111?style=for-the-badge&logo=githubpages&logoColor=white)](https://tuankhang39.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/linkedin-tuankhang--it-111?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tuankhang-it/)
+[![Email](https://img.shields.io/badge/email-say_hi-111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Khangletuan098@gmail.com)
+[![Tinh Tiem Xan](https://img.shields.io/badge/live-tinhtiemxan.com-111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tinhtiemxan.com)
 
 </div>
 
 ---
 
-## About me
+## <img src="https://api.iconify.design/material-symbols/terminal.svg?color=%238b949e" width="22" align="top" /> About me
 
-- I enjoy building complete products—from user-facing experiences to APIs and supporting systems.
-- I work primarily with **TypeScript**, **JavaScript**, **React**, and **Node.js**.
-- I also build with **Python/FastAPI**, **Go**, **SQL**, and explore **game development** and **blockchain**.
-- I care about clear product thinking, useful details, and software that is enjoyable to use.
+```ts
+const khang = {
+  role:      "Fullstack Developer",
+  location:  "Ho Chi Minh City, VN",
+  now:       "Oceannet Software · energy platform for AI GPU clusters",
+  stack:     ["React", "NestJS", "FastAPI", "Go"],
+  data:      ["PostgreSQL", "Kafka", "InfluxDB"],
+  learning:  ["Master's degree", "game dev", "Chinese 加油"],
+  coffee:    Infinity,
+};
+// → ready to ship
+```
 
-## Current focus
+## <img src="https://api.iconify.design/material-symbols/build-outline.svg?color=%238b949e" width="22" align="top" /> Daily toolkit
 
-### 🇨🇳 [Study Chinese](https://tinhtiemxan.com)
-A Chinese-learning product for Vietnamese learners, focused on practical vocabulary and workplace scenarios. It combines HSK vocabulary, spaced-repetition learning, and AI-assisted roleplay, with a web app and API.
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts,js,py,go,cs,solidity,java,powershell&theme=light" /><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,nestjs,fastapi,dotnet,vite,tailwind&theme=light" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,sqlite,kafka,docker,aws,azure,githubactions,grafana,firebase,androidstudio&theme=light" />
+</p>
 
-**Next.js · TypeScript · FastAPI · PostgreSQL · SQLAlchemy · FSRS**
+<p align="left">
+  <img src="https://cdn.simpleicons.org/preact" width="36" title="Preact" />&nbsp;
+  <img src="https://cdn.simpleicons.org/capacitor" width="36" title="Capacitor" />&nbsp;
+  <img src="https://cdn.simpleicons.org/influxdb" width="36" title="InfluxDB" />&nbsp;
+  <img src="https://cdn.simpleicons.org/keycloak" width="36" title="Keycloak" />&nbsp;
+  <img src="https://cdn.simpleicons.org/webrtc" width="36" title="WebRTC" />&nbsp;
+  <img src="https://cdn.simpleicons.org/hedera" width="36" title="Hedera" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@11/icons/openai.svg" width="36" title="OpenAI" />&nbsp;
+  <img src="https://cdn.simpleicons.org/googlegemini" width="36" title="Gemini" />
+</p>
 
-### 🐈 Consen
-A mobile-friendly life simulation game set in the Mekong Delta. Care for cats, explore local places, cook regional dishes, and build a lively home through small stories and everyday activities.
+## <img src="https://api.iconify.design/material-symbols/rocket-launch-outline.svg?color=%238b949e" width="22" align="top" /> Building now
 
-**TypeScript · Preact · PixiJS · Vite · Capacitor · Android**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-> Consen is currently in development. Its source repository is private.
+### <img src="https://api.iconify.design/material-symbols/translate.svg?color=%238b949e" width="22" align="top" /> [Tinh Tiem Xan](https://tinhtiemxan.com)
+![LIVE](https://img.shields.io/badge/status-LIVE-2ea44f?style=flat-square) · Chinese for Vietnamese professionals
 
-## Other selected projects
+- FSRS spaced-repetition flashcards (HSK 2.0 & 3.0)
+- AI workplace roleplay + AI-graded HSK mock exams
+- 9 mini-games, missions, leaderboard
+- VietQR payments, ~25-page admin CMS
+- CI/CD → Docker → GHCR → VPS
 
-### [claude-switch-tool](https://github.com/tuankhang39/claude-switch-tool)
-A Windows PowerShell utility to switch between Claude Code accounts across the CLI, Cursor, and VS Code without repeatedly logging in.
+![Next.js](https://img.shields.io/badge/Next.js-111?style=flat-square&logo=nextdotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-111?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111?style=flat-square&logo=postgresql&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-111?style=flat-square&logo=googlegemini&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-111?style=flat-square)
 
-**PowerShell · Windows · Developer tooling**
+</td>
+<td width="50%" valign="top">
 
-### [AlertHub](https://github.com/tuankhang39/alerthub)
-An event-driven backend for IoT devices and alerts, with asynchronous processing, critical-alert escalation, and searchable alert data.
+### <img src="https://api.iconify.design/material-symbols/pets.svg?color=%238b949e" width="22" align="top" /> Consen
+![IN DEV](https://img.shields.io/badge/status-IN_DEV-orange?style=flat-square) · Mekong Delta cat-raising game
 
-**NestJS · TypeScript · PostgreSQL · Redis · Bull · Docker**
+- Cats with a full life sim: hunger, fights, breeding, quirks
+- Cat café, floating market, Ô ăn quan, kites
+- ~518 tests, deterministic RNG, economy simulation
+- Procedural art: ~120 Python scripts → SVG → WebP
+- Crash-safe saves with versioned migrations
 
-### [RTC Meeting](https://github.com/tuankhang39/rtc-meeting)
-A browser-based group meeting demo using WebRTC for peer-to-peer media and Firebase Realtime Database for signaling.
+![TypeScript](https://img.shields.io/badge/TypeScript-111?style=flat-square&logo=typescript&logoColor=white)
+![PixiJS](https://img.shields.io/badge/PixiJS-111?style=flat-square)
+![Preact](https://img.shields.io/badge/Preact-111?style=flat-square&logo=preact&logoColor=white)
+![Capacitor](https://img.shields.io/badge/Capacitor-111?style=flat-square&logo=capacitor&logoColor=white)
+![Android](https://img.shields.io/badge/Android-111?style=flat-square&logo=android&logoColor=white)
 
-**TypeScript · React · WebRTC · Firebase**
+</td>
+</tr>
+</table>
 
-### [Captable Hedera](https://github.com/tuankhang39/captable-hedera)
-A Hedera Testnet experiment with an HTS token and a Solidity vesting vault, supported by Go and Hardhat scripts.
+## <img src="https://api.iconify.design/material-symbols/science-outline.svg?color=%238b949e" width="22" align="top" /> Side quests
 
-**Go · Solidity · Hedera · Hardhat**
+| Project | What it does | Stack |
+|---|---|---|
+| <img src="https://cdn.simpleicons.org/nestjs" width="16" /> [AlertHub](https://github.com/tuankhang39/alerthub) | Event-driven IoT alerts with async processing & critical-alert escalation | NestJS · Redis · Bull |
+| <img src="https://cdn.simpleicons.org/webrtc" width="16" /> [RTC Meeting](https://github.com/tuankhang39/rtc-meeting) | P2P group video calls, Firebase as the signaling server | React · WebRTC |
+| <img src="https://cdn.simpleicons.org/hedera" width="16" /> [Captable Hedera](https://github.com/tuankhang39/captable-hedera) | HTS token + Solidity vesting vault on Hedera Testnet | Go · Solidity · Hardhat |
+| <img src="https://cdn.simpleicons.org/claude" width="16" /> [claude-switch-tool](https://github.com/tuankhang39/claude-switch-tool) | Switch Claude Code accounts across CLI / Cursor / VS Code without re-login | PowerShell |
 
-## Technologies
+<details>
+<summary><img src="https://api.iconify.design/material-symbols/inventory-2-outline.svg?color=%238b949e" width="22" align="top" /> <b>More repos</b></summary>
 
-**Languages:** TypeScript, JavaScript, Python, Go, Solidity, PowerShell, Java, SQL  
-**Web:** React, Next.js, Preact, Vite, Node.js, NestJS, FastAPI  
-**Data & infrastructure:** PostgreSQL, Redis, SQLite, Docker  
-**Other:** Capacitor, Android, WebRTC, Firebase, Hedera
+[Captable](https://github.com/tuankhang39/captable) · [Code Challenge](https://github.com/tuankhang39/code-challenge) · [Wedding Card](https://github.com/tuankhang39/wedding-card) · [Battle Meme](https://github.com/tuankhang39/battle-meme) · [CI/CD DevOps](https://github.com/tuankhang39/cicd-devops)
 
-## More projects
+</details>
 
-[Portfolio](https://github.com/tuankhang39/portfolio) · [Captable](https://github.com/tuankhang39/captable) · [Code Challenge](https://github.com/tuankhang39/code-challenge) · [Wedding Card](https://github.com/tuankhang39/wedding-card) · [Battle Meme](https://github.com/tuankhang39/battle-meme) · [CI/CD DevOps](https://github.com/tuankhang39/cicd-devops)
+## <img src="https://api.iconify.design/material-symbols/bar-chart.svg?color=%238b949e" width="22" align="top" /> Stats
 
-## Contact
-
-Feel free to explore my public repositories or reach out through [GitHub](https://github.com/tuankhang39).
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tuankhang39&theme=default" width="100%" />
+  <br/><br/>
+  <img src="https://streak-stats.demolab.com?user=tuankhang39&hide_border=true" />
+</div>
 
 ---
 
-<sub>Thanks for visiting my profile.</sub>
+<div align="center">
+
+<img src="https://api.iconify.design/material-symbols/coffee-outline.svg?color=%238b949e" width="22" align="top" /> **debug_strategy:** `console.log → print → stare at the screen → explain it to the cat → figure it out`
+
+<sub>Thanks for stopping by · press <kbd>/</kbd> on my <a href="https://tuankhang39.github.io/portfolio/">portfolio</a> for a surprise </sub>
+
+</div>
