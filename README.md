@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1200&color=111111&center=true&vCenter=true&width=600&lines=%24+whoami;L%C3%AA+Tu%E1%BA%A5n+Khang;Fullstack+Developer+%C2%B7+4%2B+yrs;Not+a+TikToker." alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&pause=1200&color=2F81F7&center=true&vCenter=true&width=600&lines=%24+whoami;L%C3%AA+Tu%E1%BA%A5n+Khang;Fullstack+Developer+%C2%B7+4%2B+yrs" alt="Lê Tuấn Khang, Fullstack Developer" />
 
 **Builds enterprise systems by day · ships side products by night · sleep is still in the backlog**
 
-[![Portfolio](https://img.shields.io/badge/portfolio-tuankhang39.github.io-111?style=for-the-badge&logo=githubpages&logoColor=white)](https://tuankhang39.github.io/portfolio/)
-[![LinkedIn](https://img.shields.io/badge/linkedin-tuankhang--it-111?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tuankhang-it/)
-[![Email](https://img.shields.io/badge/email-say_hi-111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Khangletuan098@gmail.com)
-[![Tinh Tiem Xan](https://img.shields.io/badge/live-tinhtiemxan.com-111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tinhtiemxan.com)
+[![Portfolio](https://img.shields.io/badge/portfolio-tuankhang39.github.io-444C56?style=for-the-badge)](https://tuankhang39.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/linkedin-tuankhang--it-444C56?style=for-the-badge)](https://www.linkedin.com/in/tuankhang-it/)
+[![Email](https://img.shields.io/badge/email-say_hi-444C56?style=for-the-badge)](mailto:Khangletuan098@gmail.com)
+[![Tinh Tiem Xan](https://img.shields.io/badge/live-tinhtiemxan.com-444C56?style=for-the-badge)](https://tinhtiemxan.com)
 
 </div>
 
@@ -28,25 +28,6 @@ const khang = {
 // → ready to ship
 ```
 
-## <img src="https://api.iconify.design/material-symbols/build-outline.svg?color=%238b949e" width="22" align="top" /> Daily toolkit
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,go,cs,solidity,java,powershell&theme=light" /><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,nestjs,fastapi,dotnet,vite,tailwind&theme=light" /><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,sqlite,kafka,docker,aws,azure,githubactions,grafana,firebase,androidstudio&theme=light" />
-</p>
-
-<p align="left">
-  <img src="https://cdn.simpleicons.org/preact" width="36" title="Preact" />&nbsp;
-  <img src="https://cdn.simpleicons.org/capacitor" width="36" title="Capacitor" />&nbsp;
-  <img src="https://cdn.simpleicons.org/influxdb" width="36" title="InfluxDB" />&nbsp;
-  <img src="https://cdn.simpleicons.org/keycloak" width="36" title="Keycloak" />&nbsp;
-  <img src="https://cdn.simpleicons.org/webrtc" width="36" title="WebRTC" />&nbsp;
-  <img src="https://cdn.simpleicons.org/hedera" width="36" title="Hedera" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@11/icons/openai.svg" width="36" title="OpenAI" />&nbsp;
-  <img src="https://cdn.simpleicons.org/googlegemini" width="36" title="Gemini" />
-</p>
-
 ## <img src="https://api.iconify.design/material-symbols/rocket-launch-outline.svg?color=%238b949e" width="22" align="top" /> Building now
 
 <table>
@@ -62,11 +43,11 @@ const khang = {
 - VietQR payments, ~25-page admin CMS
 - CI/CD → Docker → GHCR → VPS
 
-![Next.js](https://img.shields.io/badge/Next.js-111?style=flat-square&logo=nextdotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-111?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111?style=flat-square&logo=postgresql&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-111?style=flat-square&logo=googlegemini&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-111?style=flat-square)
+![Next.js](https://img.shields.io/badge/Next.js-444C56?style=flat-square&logo=nextdotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-444C56?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-444C56?style=flat-square&logo=postgresql&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-444C56?style=flat-square&logo=googlegemini&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-444C56?style=flat-square)
 
 </td>
 <td width="50%" valign="top">
@@ -80,38 +61,40 @@ const khang = {
 - Procedural art: ~120 Python scripts → SVG → WebP
 - Crash-safe saves with versioned migrations
 
-![TypeScript](https://img.shields.io/badge/TypeScript-111?style=flat-square&logo=typescript&logoColor=white)
-![PixiJS](https://img.shields.io/badge/PixiJS-111?style=flat-square)
-![Preact](https://img.shields.io/badge/Preact-111?style=flat-square&logo=preact&logoColor=white)
-![Capacitor](https://img.shields.io/badge/Capacitor-111?style=flat-square&logo=capacitor&logoColor=white)
-![Android](https://img.shields.io/badge/Android-111?style=flat-square&logo=android&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-444C56?style=flat-square&logo=typescript&logoColor=white)
+![PixiJS](https://img.shields.io/badge/PixiJS-444C56?style=flat-square)
+![Preact](https://img.shields.io/badge/Preact-444C56?style=flat-square&logo=preact&logoColor=white)
+![Capacitor](https://img.shields.io/badge/Capacitor-444C56?style=flat-square&logo=capacitor&logoColor=white)
+![Android](https://img.shields.io/badge/Android-444C56?style=flat-square&logo=android&logoColor=white)
 
 </td>
 </tr>
 </table>
+
+## <img src="https://api.iconify.design/material-symbols/build-outline.svg?color=%238b949e" width="22" align="top" /> Daily toolkit
+
+<img src="https://skillicons.dev/icons?i=ts,py,go,react,nextjs,nestjs,fastapi,postgres,redis,kafka,docker,aws,githubactions,grafana&perline=7&theme=light" alt="TypeScript, Python, Go, React, Next.js, NestJS, FastAPI, PostgreSQL, Redis, Kafka, Docker, AWS, GitHub Actions, Grafana" />
 
 ## <img src="https://api.iconify.design/material-symbols/science-outline.svg?color=%238b949e" width="22" align="top" /> Side quests
 
 | Project | What it does | Stack |
 |---|---|---|
 | <img src="https://cdn.simpleicons.org/nestjs" width="16" /> [AlertHub](https://github.com/tuankhang39/alerthub) | Event-driven IoT alerts with async processing & critical-alert escalation | NestJS · Redis · Bull |
-| <img src="https://cdn.simpleicons.org/webrtc" width="16" /> [RTC Meeting](https://github.com/tuankhang39/rtc-meeting) | P2P group video calls, Firebase as the signaling server | React · WebRTC |
-| <img src="https://cdn.simpleicons.org/hedera" width="16" /> [Captable Hedera](https://github.com/tuankhang39/captable-hedera) | HTS token + Solidity vesting vault on Hedera Testnet | Go · Solidity · Hardhat |
+| <img src="https://cdn.simpleicons.org/webrtc/8B949E" width="16" /> [RTC Meeting](https://github.com/tuankhang39/rtc-meeting) | P2P group video calls, Firebase as the signaling server | React · WebRTC |
+| <img src="https://cdn.simpleicons.org/hedera/8B949E" width="16" /> [Captable Hedera](https://github.com/tuankhang39/captable-hedera) | HTS token + Solidity vesting vault on Hedera Testnet | Go · Solidity · Hardhat |
 | <img src="https://cdn.simpleicons.org/claude" width="16" /> [claude-switch-tool](https://github.com/tuankhang39/claude-switch-tool) | Switch Claude Code accounts across CLI / Cursor / VS Code without re-login | PowerShell |
 
 <details>
 <summary><img src="https://api.iconify.design/material-symbols/inventory-2-outline.svg?color=%238b949e" width="22" align="top" /> <b>More repos</b></summary>
 
-[Captable](https://github.com/tuankhang39/captable) · [Code Challenge](https://github.com/tuankhang39/code-challenge) · [Wedding Card](https://github.com/tuankhang39/wedding-card) · [Battle Meme](https://github.com/tuankhang39/battle-meme) · [CI/CD DevOps](https://github.com/tuankhang39/cicd-devops)
+[Wedding Card](https://github.com/tuankhang39/wedding-card) · [Battle Meme](https://github.com/tuankhang39/battle-meme) · [CI/CD DevOps](https://github.com/tuankhang39/cicd-devops)
 
 </details>
 
 ## <img src="https://api.iconify.design/material-symbols/bar-chart.svg?color=%238b949e" width="22" align="top" /> Stats
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tuankhang39&theme=default" width="100%" />
-  <br/><br/>
-  <img src="https://streak-stats.demolab.com?user=tuankhang39&hide_border=true" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tuankhang39&theme=transparent" width="100%" alt="GitHub contributions in the last year" />
 </div>
 
 ---
